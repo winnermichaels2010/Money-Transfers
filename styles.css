@@ -133,6 +133,9 @@ a{
     height: 40px;
     border-radius: 100%;
 }
+.c1::after{
+    
+}
 
 .ir1{
     margin-left: 10px;
