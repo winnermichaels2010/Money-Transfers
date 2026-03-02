@@ -97,15 +97,16 @@ a{
 }
 
 .content{
+    padding: 20px;
     grid-area: content;
-    background-color: aqua;
+    background-color: #ffffff;
 }
 
 
 .main-img{
     border-radius: 15px;
-    margin: 50px;
-    margin-right: 40px;
+    /* margin: 50px; */
+    /* margin-right: 40px; */
     width: 600px;
     height: 400px;
 }
@@ -122,18 +123,39 @@ a{
 
 .r1{
     position: relative;
-    bottom: 390px;
-    left: 50px;
+    bottom: 340px;
+    left: 5px;
 }
 
 .r2{
     position: relative;
-    bottom: 190px;
-    left: 20px;
+    bottom: 100px;
 }
 
 .r3{
     position: relative;
-    bottom: 410px;
-    left: 20px;
+    bottom: 360px;
+}
+
+.p3{
+    font-size: 20px;
+    width: 300px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer{
+    width: 500px;
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (max-width: 1024px){
+    .sidebar{
+        flex-direction: column;
+    }
 }
